@@ -174,8 +174,6 @@ Through this lab, I understood the following concepts:
 
 ## 📸 Screenshots
 
-Screenshots of the GitHub Actions execution will be added below as evidence of completing this lab.
-
 ### 1. Workflow Execution Page
 
 
