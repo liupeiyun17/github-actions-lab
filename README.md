@@ -175,15 +175,12 @@ Through this lab, I understood the following concepts:
 ## 📸 Screenshots
 
 ### 1. Workflow Execution Page
-
-
+![screenshot 1.jpg](screenshot%201.jpg)
 
 ### 2. Job Execution View (Parallel Execution)
-
-_Add screenshot showing both jobs running independently here._
-
+![screenshot2.jpg](screenshot2.jpg)
 ### 3. Job Execution View (With Dependency)
-
+![screenshot6.jpg](screenshot6.jpg)
 
 
 ## 📖 References
