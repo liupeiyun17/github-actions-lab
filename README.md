@@ -183,12 +183,6 @@ Through this lab, I understood the following concepts:
 ![screenshot6.jpg](screenshot6.jpg)
 
 
-## 📖 References
-
-- [GitHub Actions Tutorial – MyTutorial GitHub Action](https://github.com/zhamri/MyTutorial-GitHubAction/wiki)
-
----
-
 
 **Topic:** GitHub Actions – Workflow vs Job vs Step
 
